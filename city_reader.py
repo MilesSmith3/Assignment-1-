@@ -1,12 +1,18 @@
 # city_reader.py
 # Read the city data from a CSV File
 # Starter Code from CSC 210
-# Modified by: [Your Name]
+# Modified by: [Miles Smith]
 
 from csv import DictReader
 from city_data import CityData
 
 def read_city_from_csv(file_path, city_name):
-    # YOUR CODE HERE
-    # Read the data for the specific city named 
-    # city_name into a CityData object and return it
+    years = []
+    populations = []
+    with open(file_path, newline='') as csv_file:
+        reader = DictReader(csv_file)
+        for row in reader:
+            if row['City'] == city_name:
+                years.append(int(row['Year']))
+                populations.append(int(row['Population']))
+    return CityData(city_name, min(years), max(years), populations)
