@@ -22,5 +22,3 @@ class CityData:
             raise IndexError("Year out of range")
 
         return self._data[year - self._start_year]
-
-    
