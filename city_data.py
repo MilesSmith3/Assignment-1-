@@ -1,7 +1,7 @@
 # city_data.py
 # A class for storing a city's population data
 # Starter Code from CSC 210
-# Modified by: [Miles Smith]
+# Modified by: [Miles Smith.]
 
 class CityData:
     def __init__(self, name, start_year, end_year, data):
