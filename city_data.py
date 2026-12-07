@@ -17,7 +17,10 @@ class CityData:
     def __getitem__(self, year):
         if not isinstance(year, int):
             raise TypeError("Year must be an integer")
+
         if year < self._start_year or year > self._end_year:
             raise IndexError("Year out of range")
+
         return self._data[year - self._start_year]
+
     
